@@ -83,6 +83,7 @@ text-align:justify;
     display: flex;
     justify-content:space-between;
     margin-bottom: 12px;
+    padding: 3px;
 }
 
 .nutrition-2 {
@@ -91,6 +92,7 @@ text-align:justify;
      display: flex;
     justify-content: space-between;
     margin-bottom: 12px;
+    padding: 3px;
 }
 
 .nutrition-3 {
@@ -99,6 +101,7 @@ text-align:justify;
      display: flex;
     justify-content: space-between;
     margin-bottom: 12px;
+    padding: 3px;
 }
 
 .nutrition-4 {
@@ -106,6 +109,7 @@ text-align:justify;
      display: flex;
     justify-content: space-between;
     margin-bottom: 12px;
+    padding: 3px;
     }
 
 .value {
